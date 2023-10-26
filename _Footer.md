@@ -1,1 +1,0 @@
-- [安装程序](https://github.com/1226085293/mk_framework/wiki/%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F)
