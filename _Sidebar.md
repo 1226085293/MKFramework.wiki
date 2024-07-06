@@ -24,6 +24,8 @@
 
 [4. 重复代码？状态还原？通通解决](https://github.com/1226085293/MKFramework/wiki/%E6%96%B0%E6%89%8B%E5%BC%95%E5%AF%BC%E2%80%90%E9%87%8D%E5%A4%8D%E4%BB%A3%E7%A0%81%EF%BC%9F%E7%8A%B6%E6%80%81%E8%BF%98%E5%8E%9F%EF%BC%9F%E9%80%9A%E9%80%9A%E8%A7%A3%E5%86%B3)
 
+[5. 多边形遮罩](https://github.com/1226085293/MKFramework/wiki/%E6%96%B0%E6%89%8B%E5%BC%95%E5%AF%BC%E2%80%90%E5%A4%9A%E8%BE%B9%E5%BD%A2%E9%81%AE%E7%BD%A9)
+
 ## 多语言
 [1. 切换语言及配置](https://github.com/1226085293/MKFramework/wiki/%E5%A4%9A%E8%AF%AD%E8%A8%80%E2%80%90%E5%88%87%E6%8D%A2%E8%AF%AD%E8%A8%80%E5%8F%8A%E9%85%8D%E7%BD%AE)
 
