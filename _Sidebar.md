@@ -18,7 +18,7 @@
 ### 新手引导
 [1. 从最简单开始](https://github.com/1226085293/MKFramework/wiki/%E6%96%B0%E6%89%8B%E5%BC%95%E5%AF%BC%E2%80%90%E4%BB%8E%E6%9C%80%E7%AE%80%E5%8D%95%E5%BC%80%E5%A7%8B)
 
-[2. 插入步骤](https://github.com/1226085293/MKFramework/wiki/%E6%96%B0%E6%89%8B%E5%BC%95%E5%AF%BC%E2%80%90%E6%8F%92%E5%85%A5%E6%AD%A5%E9%AA%A4)
+[2. 步骤插入与顺序修改](https://github.com/1226085293/MKFramework/wiki/%E6%96%B0%E6%89%8B%E5%BC%95%E5%AF%BC%E2%80%90%E6%8F%92%E5%85%A5%E6%AD%A5%E9%AA%A4)
 
 [3. 暂停与完成](https://github.com/1226085293/MKFramework/wiki/%E6%96%B0%E6%89%8B%E5%BC%95%E5%AF%BC%E2%80%90%E6%9A%82%E5%81%9C%E4%B8%8E%E5%AE%8C%E6%88%90)
 
