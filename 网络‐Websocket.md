@@ -68,3 +68,7 @@ this._ws2.message.request(test.test_c.create())?.then((value) => { ... });
 // socket对象：mk.network.websocket | mk.network.wx_websocket
 new mk.network.base_.send_tide(socket对象, -1);
 ```
+
+## 参考链接
+
+https://forum.cocos.org/t/topic/152214?u=1226085293
