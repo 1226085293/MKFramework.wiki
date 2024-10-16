@@ -32,11 +32,11 @@ reload 时会自动更新 bundle 信息
 #### 加载
 
 ```ts
-mk.bundle.load_scene("xxx")
+mk.bundle.load_scene("xxx", { bundle_s: "bundle名" })
 ```
 
 #### 预加载
 
 ```ts
-mk.bundle.load_scene("xxx", { preload_b: true })
+mk.bundle.load_scene("xxx", { bundle_s: "bundle名", preload_b: true })
 ```
