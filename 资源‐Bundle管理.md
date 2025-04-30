@@ -25,7 +25,7 @@ mk.bundle.load("xxx")
 mk.bundle.reload({ ... })
 ```
 
-reload 时会自动更新 bundle 信息
+reload 时会自动更新 bundle 的脚本及资源，用于替代 manifest 的热更方式
 
 ### Scene
 
