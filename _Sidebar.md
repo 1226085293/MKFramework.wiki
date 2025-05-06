@@ -52,7 +52,7 @@
 ### 资源
 [1. 加载/释放](https://github.com/1226085293/MKFramework/wiki/%E8%B5%84%E6%BA%90%E2%80%90%E5%8A%A0%E8%BD%BD-%E9%87%8A%E6%94%BE)
 
-[2. Bundle管理/热更](https://github.com/1226085293/MKFramework/wiki/%E8%B5%84%E6%BA%90%E2%80%90Bundle%E7%AE%A1%E7%90%86)
+[2. Bundle管理/热更](https://github.com/1226085293/MKFramework/wiki/%E8%B5%84%E6%BA%90%E2%80%90Bundle%E7%AE%A1%E7%90%86-%E7%83%AD%E6%9B%B4)
 
 ## 教程
 
